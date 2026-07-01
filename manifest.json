@@ -1,0 +1,69 @@
+{
+  "model_id": "google/gemma-4-12B-it",
+  "archive_name": "gemma-4-12B-it.tar",
+  "chunk_size_bytes": 2040109465,
+  "archive_size_bytes": 23951800320,
+  "archive_sha256": "78b46dacd117975a6d89d9a77a0847d28d0979e154a5e77043d5fff988f2c69d",
+  "chunks": [
+    {
+      "name": "gemma-4-12B-it.tar.part001",
+      "size_bytes": 2040109465,
+      "sha256": "cc7db7ba265dea2861f4eb372d1a205d26c72f99df0585b243fd7fea86dab111"
+    },
+    {
+      "name": "gemma-4-12B-it.tar.part002",
+      "size_bytes": 2040109465,
+      "sha256": "491b9afc10a51579ebd99c04539cad833e8b14aed0f93814007ea344697f0110"
+    },
+    {
+      "name": "gemma-4-12B-it.tar.part003",
+      "size_bytes": 2040109465,
+      "sha256": "cbb687f63eba0faa2ce151160d292a59a61e57f593e6a1b51b840887daaea826"
+    },
+    {
+      "name": "gemma-4-12B-it.tar.part004",
+      "size_bytes": 2040109465,
+      "sha256": "50f05678a3884faaa51b13808b08bd74c88669d69a75a1d3908dfbeafaa2c982"
+    },
+    {
+      "name": "gemma-4-12B-it.tar.part005",
+      "size_bytes": 2040109465,
+      "sha256": "c89e9c8f63e82745a53278acc43071a1dda3e455dce317bfaf40bf7bccb604aa"
+    },
+    {
+      "name": "gemma-4-12B-it.tar.part006",
+      "size_bytes": 2040109465,
+      "sha256": "bae0009902e570acc5d3fca9aefafe8c0073823070bd68d2dcac6c800565e46f"
+    },
+    {
+      "name": "gemma-4-12B-it.tar.part007",
+      "size_bytes": 2040109465,
+      "sha256": "2855de3d61dec93435562f44fb0e18f5e9efe00c37782b40a665268f0ddabebb"
+    },
+    {
+      "name": "gemma-4-12B-it.tar.part008",
+      "size_bytes": 2040109465,
+      "sha256": "c0ef6344e5e9644645fb2f7a9d24c6ad21acaca758e353a868fdd581b61dcfb1"
+    },
+    {
+      "name": "gemma-4-12B-it.tar.part009",
+      "size_bytes": 2040109465,
+      "sha256": "b2e25e215a0465b9e9bb7ffd3a3956f66e8e2dc3b18bed00a3261464bc0ae3d3"
+    },
+    {
+      "name": "gemma-4-12B-it.tar.part010",
+      "size_bytes": 2040109465,
+      "sha256": "75e47e176f7bfaaddfd404025592d1f2566ae583eb89b80ad22bc14a95749621"
+    },
+    {
+      "name": "gemma-4-12B-it.tar.part011",
+      "size_bytes": 2040109465,
+      "sha256": "5d8ad520cf2954c60abb97d2c41e3046411b1c497a99bcb0506f45c13afb8a70"
+    },
+    {
+      "name": "gemma-4-12B-it.tar.part012",
+      "size_bytes": 1510596205,
+      "sha256": "7fc6eb1c0f863f8526f0abf0177c32202ca04eff1d46d63413e37e6587b31645"
+    }
+  ]
+}
