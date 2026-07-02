@@ -11,7 +11,7 @@
 
 ## 下载
 
-从 [Releases](https://github.com/OWNER/test-gemma/releases/tag/v1.0.0) 下载以下文件：
+从 [Releases](https://github.com/zhaoymn/test-gemma/releases/tag/v1.0.0) 下载以下文件：
 
 - `gemma-4-12B-it.tar.part001` ~ `gemma-4-12B-it.tar.part012`
 - `manifest.json`
